@@ -26,7 +26,6 @@
     PS C:\> .\__remediation_template(STIG-ID-WN10-AU-000500).ps1 
 #>
 
-# YOUR CODE GOES HERE
 # Remediation: Configure Application Event Log maximum size
 # OS: Windows 11
 # PowerShell: 5.1 or later
