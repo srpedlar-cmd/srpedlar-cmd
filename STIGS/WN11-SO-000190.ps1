@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-    This remediation configures Kerberos encryption to prevent the use of DES and RC4 encryption suites while allowing AES encryption and future encryption types
+    This remediation configurs a Windows registry setting that controls which encryption types Kerberos is permitted to use.
 
 .NOTES
     Author          : Steven Pedlar
