@@ -4,7 +4,7 @@
 
 .NOTES
     Author          : Steven Pedlar
-    LinkedIn        : linkedin.com/in/joshmadakor/
+    LinkedIn        : linkedin.com/in/steven-pedlar
     GitHub          : github.com/srpedlar-cmd
     Date Created    : 2026-12-08
     Last Modified   : 2026-12-08
