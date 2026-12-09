@@ -1,6 +1,6 @@
 <#
 .SYNOPSIS
-    This remediation disables AlwaysInstallElevated in the Windows Installer policy.
+    This remediation configures Kerberos encryption to prevent the use of DES and RC4 encryption suites while allowing AES encryption and future encryption types
 
 .NOTES
     Author          : Steven Pedlar
